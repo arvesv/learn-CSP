@@ -1,12 +1,18 @@
-# Content Security Policy (CSP) experiment site
+# My Content Security Policy (CSP) experiment site
 
-Hi.
-
-I use this repo to test/learn CSP. I.e. change code here and see the result at [https://arvesv.com/learn-CSP](https://arvesv.com/learn-CSP/)
+This site/repo is for me to learn CSP. It is not made for you😊.
 
 
 
-My learnings:
+
+
+
+
+
+
+
+
+My learnings from this:
 - CSP is from the web server and I don't control the web server on GitHub Pages, but I can use meta tags to set the same settings
 - HTMX and CSP does not mix to well.
 
